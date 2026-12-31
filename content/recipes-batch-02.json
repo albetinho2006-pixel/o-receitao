@@ -86,7 +86,16 @@
       "notes": "Se o arroz continuar firme, junte um pouco de água quente.",
       "source": "Receita original de O Receitão.",
       "sourceUrl": "",
-      "imageStatus": "Pendente: fotografia real e licença por verificar."
+      "imageStatus": "Fotografia Wikimedia Commons com licença aberta verificada; crédito e origem registados.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coconut%20Rice.jpg",
+        "alt": "Arroz de coco servido num prato",
+        "credit": "Aderiqueza, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coconut_Rice.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "afr-013",

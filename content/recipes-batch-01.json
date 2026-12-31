@@ -110,7 +110,16 @@
       "notes": "O tempo depende da idade e do corte da galinha. Confirme que a carne está cozinhada junto ao osso.",
       "source": "Embaixada da República de Angola no Japão, Gastronomia Angolana; método e quantidades adaptados.",
       "sourceUrl": "https://www.angola.or.jp/pt/angolan_cuisine-pt/",
-      "imageStatus": "Pendente: selecionar fotografia real com licença e crédito verificados."
+      "imageStatus": "Fotografia Wikimedia Commons com licença aberta verificada; crédito e origem registados.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moamba%20traditional%20dish%20in%20Luanda.JPG",
+        "alt": "Muamba de galinha tradicional de Luanda com óleo de palma e acompanhamentos",
+        "credit": "Rui Gabriel Correia, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moamba_traditional_dish_in_Luanda.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "ang-003",
@@ -295,7 +304,16 @@
       "notes": "Bananas mais maduras cozinham mais depressa e ficam mais doces; para acompanhar pratos salgados, prefira as verdes ou pouco maduras.",
       "source": "Receita original de acompanhamento baseada no uso tradicional de banana-pão na gastronomia angolana descrito pela Embaixada de Angola no Japão.",
       "sourceUrl": "https://www.angola.or.jp/pt/angolan_cuisine-pt/",
-      "imageStatus": "Pendente: selecionar fotografia real com licença e crédito verificados."
+      "imageStatus": "Fotografia Wikimedia Commons com licença aberta verificada; crédito e origem registados.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boiled%20ripe%20plantain.jpg",
+        "alt": "Banana-pão madura cozida",
+        "credit": "DromoTetteh, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boiled_ripe_plantain.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "ang-008",

@@ -263,7 +263,16 @@
       ],
       "notes": "Deixe o recheio arrefecer antes de montar para não amolecer a massa. Na fritura, não sobrecarregue a panela.",
       "source": "Receita original de samosas vegetarianas.",
-      "imageStatus": "Pendente: fotografia real e licença por verificar."
+      "imageStatus": "Fotografia Wikimedia Commons com licença aberta verificada; crédito e origem registados.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vegetable%20Samosa.jpg",
+        "alt": "Samosas recheadas com vegetais",
+        "credit": "Rajan1981, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vegetable_Samosa.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "afr-027",
@@ -328,7 +337,16 @@
       ],
       "notes": "Prepare os componentes separadamente para manter as texturas. Pode usar grão cozido de conserva, bem escorrido.",
       "source": "Receita original inspirada no koshari egípcio.",
-      "imageStatus": "Pendente: fotografia real e licença por verificar."
+      "imageStatus": "Fotografia Wikimedia Commons com licença aberta verificada; crédito e origem registados.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Koshari.jpg",
+        "alt": "Koshari egípcio tradicional",
+        "credit": "Youmna9115, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koshari.jpg",
+        "license": "CC0 1.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "afr-029",
@@ -364,7 +382,16 @@
       ],
       "notes": "Junte água quente se preferir uma sopa mais líquida. O limão deve ser adicionado no final.",
       "source": "Receita original de O Receitão.",
-      "imageStatus": "Pendente: fotografia real e licença por verificar."
+      "imageStatus": "Fotografia Wikimedia Commons com licença aberta verificada; crédito e origem registados.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lentil%20soup%20in%20a%20bowl.jpg",
+        "alt": "Sopa de lentilhas vermelhas numa tigela",
+        "credit": "Dmitry Bagrov, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lentil_soup_in_a_bowl.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "afr-030",
