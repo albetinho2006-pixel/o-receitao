@@ -284,7 +284,16 @@
       "notes": "A quantidade de água varia conforme a moagem da fuba e a textura desejada. Mexer continuamente ajuda a evitar grumos.",
       "source": "Embaixada da República de Angola no Japão, Gastronomia Angolana; receita de base adaptada.",
       "sourceUrl": "https://www.angola.or.jp/pt/angolan_cuisine-pt/",
-      "imageStatus": "Pendente: selecionar fotografia real com licença e crédito verificados."
+      "imageStatus": "Fotografia de funge angolano com licença CC BY 3.0 verificada; crédito e origem registados.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Funge.jpg",
+        "alt": "Funge, acompanhamento tradicional de Angola",
+        "credit": "Adriao, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Funge.jpg",
+        "license": "CC BY 3.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "ang-007",
