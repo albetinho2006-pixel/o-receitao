@@ -34,3 +34,17 @@ As fotografias atualmente usadas são imagens alojadas em `images.unsplash.com`,
 - Panquecas: Sam Moghadam Khamseh — https://unsplash.com/photos/pancakes-with-strawberries-and-blueberries-on-top-yxZSAjyToP4
 
 Antes de produção, verificar cada imagem individualmente, confirmar correspondência visual, licença e atribuição aplicável. Os links de pesquisa são referências temporárias de seleção, não confirmação da fotografia final.
+
+
+## Páginas individuais e SEO
+
+- Cada uma das seis receitas iniciais tem uma página HTML própria em `receitas/`.
+- As páginas incluem título, descrição, conteúdo visível e dados estruturados `Recipe` em JSON-LD.
+- `receitas/index.html` funciona como índice navegável para o catálogo.
+- Os cartões da página inicial ligam diretamente às páginas completas; a pré-visualização em modal continua disponível.
+- `robots.txt` permite a indexação pública.
+- O sitemap XML e as URLs canónicas ficam pendentes até existir um domínio definitivo. Não foi inventado um domínio temporário.
+
+## Estado de validação
+
+As alterações foram publicadas no branch `main`. Os ficheiros foram relidos através do GitHub para confirmar a presença das páginas, ligações e dados estruturados. Ainda falta executar testes num navegador real, verificar visualmente todas as fotografias e testar a experiência em telemóveis e computadores antes do lançamento.
