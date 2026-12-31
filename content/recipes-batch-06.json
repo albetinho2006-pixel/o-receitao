@@ -1671,6 +1671,40 @@
       "image": null,
       "imageStatus": "Imagem pendente: fotografia licenciada ou imagem original gerada ainda por associar e validar.",
       "published": false
+    },
+    {
+      "id": "int-100",
+      "slug": "pavlova-australiana",
+      "name": "Pavlova australiana",
+      "origin": "Austrália/Nova Zelândia",
+      "category": "Sobremesas",
+      "servings": 4,
+      "prepMinutes": 25,
+      "cookMinutes": 75,
+      "restMinutes": 0,
+      "totalMinutes": 100,
+      "difficulty": "Avançada",
+      "description": "Merengue crocante por fora e macio no centro, coberto com natas e fruta fresca.",
+      "ingredients": [
+        "4 claras de ovo",
+        "220 g açúcar fino",
+        "1 c. chá amido de milho",
+        "1 c. chá vinagre",
+        "250 ml natas para bater",
+        "frutos vermelhos e kiwi"
+      ],
+      "steps": [
+        "Bata as claras até formar espuma e adicione o açúcar gradualmente até obter merengue firme e brilhante.",
+        "Envolva o amido e o vinagre com movimentos suaves.",
+        "Modele um disco sobre papel vegetal e asse a 120 °C até secar por fora.",
+        "Desligue o forno e deixe arrefecer no interior com a porta entreaberta.",
+        "Bata as natas e coloque sobre o merengue frio; finalize com fruta pouco antes de servir."
+      ],
+      "notes": "Monte com natas e fruta apenas perto de servir para preservar a textura.",
+      "source": "https://www.recipetineats.com/pavlova-recipe/",
+      "image": null,
+      "imageStatus": "Imagem pendente: fotografia licenciada ou imagem original gerada ainda por associar e validar.",
+      "published": false
     }
   ]
 }
