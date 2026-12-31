@@ -1,10 +1,10 @@
 {
   "project": "O Receitão",
   "batch": 4,
-  "status": "editorial-draft",
+  "status": "published",
   "createdAt": "2026-12-31",
   "published": true,
-  "purpose": "Lote de expansão internacional em rascunho editorial. As receitas só entram no catálogo público quando forem revistas e tiverem imagem com licença verificada ou imagem ilustrativa gerada com proveniência registada.",
+  "purpose": "Lote internacional publicado. As dez fotografias têm licenças verificadas e créditos registados. As receitas continuam sujeitas a revisão editorial contínua.",
   "recipes": [
     {
       "id": "int-031",
@@ -48,8 +48,16 @@
       ],
       "notes": "As versões variam por família e região. O ceebu jën tradicional pode incluir peixe seco, moluscos e legumes sazonais; esta versão doméstica simplifica esses ingredientes sem alterar a estrutura principal do prato. Confirme que o peixe fica completamente cozinhado.",
       "source": "Adaptação editorial baseada na descrição patrimonial da UNESCO e numa receita senegalesa publicada por Au Sénégal. https://ich.unesco.org/en/RL/ceebu-jen-a-culinary-art-of-senegal-01748 ; https://www.au-senegal.com/IMG/article_PDF/Ceebu-jen-riz-au-poisson_a3443.pdf",
-      "imageStatus": "Pendente: fotografia licenciada ou imagem ilustrativa identificada.",
-      "published": false
+      "imageStatus": "Fotografia Wikimedia Commons; licença verificada e crédito registado.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceebu%20Jen%2C%20Senegalese%20dish.jpg",
+        "alt": "Ceebu Jën senegalês com arroz, peixe e legumes",
+        "credit": "Alweaver2, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceebu_Jen,_Senegalese_dish.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "int-032",
@@ -87,8 +95,16 @@
       ],
       "notes": "Efo riro significa aproximadamente folhas mexidas na língua Yoruba. A folha tradicional shoko pode ser substituída por espinafres; o iru dá sabor característico, mas pode ser omitido. Esta versão não inclui carne, peixe seco ou marisco.",
       "source": "Adaptação vegetariana baseada na descrição culinária Yoruba e na receita de Efo Riro da Saveur. https://www.saveur.com/recipes/efo-riro-recipe/",
-      "imageStatus": "Pendente: fotografia licenciada ou imagem ilustrativa identificada.",
-      "published": false
+      "imageStatus": "Fotografia Wikimedia Commons; licença verificada e crédito registado.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Efo%20riro.jpg",
+        "alt": "Efo riro nigeriano de folhas verdes",
+        "credit": "Bukky658, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Efo_riro.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "int-033",
@@ -124,8 +140,16 @@
       ],
       "notes": "A receita documentada no Norte do Gana usa farinha de feijão-frade, água e folhas de Thaumatococcus daniellii, bananeira ou palha de milho. O tempo longo de vapor é essencial para cozinhar o centro.",
       "source": "Adaptação para quatro pessoas de Traditional Recipes from the Northern Region of Ghana, World Vegetable Center/UrbanFoodPlus, receita Tubaani. https://nutritionconnect.org/sites/default/files/2021-02/eb0268_Traditional%20recipes%20from%20the%20Northern%20Region%20of%20Ghana.pdf",
-      "imageStatus": "Pendente: fotografia licenciada ou imagem ilustrativa identificada.",
-      "published": false
+      "imageStatus": "Fotografia Wikimedia Commons; licença verificada e crédito registado.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Plate%20of%20Tubaani%20Served%20with%20Tomato%20Stew.jpg",
+        "alt": "Tubaani do Norte do Gana servido com molho de tomate",
+        "credit": "Uthman salma, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Plate_of_Tubaani_Served_with_Tomato_Stew.jpg",
+        "license": "CC0 1.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "int-034",
@@ -162,8 +186,16 @@
       ],
       "notes": "Attiéké é um produto de mandioca fermentada e cozida a vapor, tradicionalmente produzido por comunidades lagunares da Costa do Marfim. Esta receita usa attiéké já preparado; não tenta reproduzir em casa o processo de fermentação e desintoxicação da mandioca.",
       "source": "UNESCO, Skills related to Attiéké production in Côte d’Ivoire; FAO, produção de attiéké. https://ich.unesco.org/en/RL/skills-related-to-attieke-production-in-cote-d-ivoire-02086 ; https://www.fao.org/4/x5415e/x5415e05.htm",
-      "imageStatus": "Pendente: fotografia licenciada ou imagem ilustrativa identificada.",
-      "published": false
+      "imageStatus": "Fotografia Wikimedia Commons; licença verificada e crédito registado.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atti%C3%A9k%C3%A9%20poisson.jpg",
+        "alt": "Attiéké da Costa do Marfim servido com peixe",
+        "credit": "Zak Le Messager, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Attiéké_poisson.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "int-035",
@@ -193,8 +225,16 @@
       ],
       "notes": "O matoke tradicional é feito com bananas verdes de cozinhar, não banana-pão madura. A fonte consultada descreve cozedura a vapor em folhas de bananeira; pode ser servido com molho de amendoim ou guisado, mas estes acompanhamentos não fazem parte desta preparação básica.",
       "source": "A Cookbook of Uganda's Traditional Foods, receita Steamed Matooke. https://www.eresourcesforhealth.org/wp-content/uploads/2024/06/A-Cookbook-of-Ugandas-Traditional-Foods.pdf",
-      "imageStatus": "Pendente: fotografia licenciada ou imagem ilustrativa identificada.",
-      "published": false
+      "imageStatus": "Fotografia Wikimedia Commons; licença verificada e crédito registado.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Matooke%20(Steamed%20Bananas).jpg",
+        "alt": "Matoke ugandense cozido a vapor em folhas de bananeira",
+        "credit": "Nabunje Leticia, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matooke_(Steamed_Bananas).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "int-036",
@@ -225,9 +265,17 @@
       ],
       "notes": "O tempo total inclui 3 horas de demolha. A cor tradicional vem das folhas de waakye, bainhas de sorgo. Pode acompanhar com molho de tomate, ovo ou banana-pão, servidos à parte.",
       "source": "Ghana Revenue Authority, Waakye; AfricaRice/Rice Today. https://gra.gov.gh/wp-content/uploads/2025/02/GRA-NEWS-3rd-Edition-2024.pdf ; https://ricetoday.irri.org/waakye-a-popular-dish-from-ghana-made-with-rice-and-beans/",
-      "imageStatus": "Pendente: fotografia licenciada ou imagem ilustrativa identificada.",
-      "published": false,
-      "restMinutes": 180
+      "imageStatus": "Fotografia Wikimedia Commons; licença verificada e crédito registado.",
+      "published": true,
+      "restMinutes": 180,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Waakye.jpg",
+        "alt": "Waakye ganês de arroz e feijão",
+        "credit": "Kwabena, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waakye.jpg",
+        "license": "CC BY 3.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "int-037",
@@ -265,8 +313,16 @@
       ],
       "notes": "Se não encontrar limão em conserva, use casca fina de limão fresco e um pouco de sumo no final; o resultado será uma adaptação, não o mesmo sabor. Confirme que o frango fica completamente cozinhado.",
       "source": "Receita de referência Riverford, Chicken, olive and preserved lemon tagine. https://www.riverford.co.uk/recipes/chicken-olive-preserved-lemon-tagine",
-      "imageStatus": "Pendente: fotografia licenciada ou imagem ilustrativa identificada.",
-      "published": false
+      "imageStatus": "Fotografia Wikimedia Commons; licença verificada e crédito registado.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moroccan%20food-Chicken%20tagine%20with%20preserved%20lemons%20and%20olives-02.jpg",
+        "alt": "Tajine marroquino de frango com limão em conserva e azeitonas",
+        "credit": "Foodista, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moroccan_food-Chicken_tagine_with_preserved_lemons_and_olives-02.jpg",
+        "license": "CC BY 2.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "int-038",
@@ -301,9 +357,17 @@
       ],
       "notes": "O tempo total inclui 12 horas de demolha. Favas secas podem demorar mais a cozer conforme a idade e variedade. Cozinhe até ficarem completamente macias. A receita de referência do Kelsey Museum recomenda demolha durante a noite e cozedura lenta de 2 a 2,5 horas.",
       "source": "Kelsey Museum of Archaeology, University of Michigan, Ful Medames: https://lsa.umich.edu/kelsey/education/educational-resources/recipes.html",
-      "imageStatus": "Pendente: fotografia licenciada ou imagem ilustrativa identificada.",
-      "published": false,
-      "restMinutes": 720
+      "imageStatus": "Fotografia Wikimedia Commons; licença verificada e crédito registado.",
+      "published": true,
+      "restMinutes": 720,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ful%20medames.jpg",
+        "alt": "Ful medames egípcio servido com pão e vegetais em conserva",
+        "credit": "Zachbe, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ful_medames.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "int-039",
@@ -334,8 +398,16 @@
       ],
       "notes": "O dashi tradicional pode ser preparado com kombu e flocos de bonito; para uma versão vegetariana, use dashi apenas de kombu ou cogumelos. O miso contém soja e pode conter cereais com glúten, conforme o tipo.",
       "source": "Web Japan, Miso Soup with Tofu; Kikkoman, Japanese Miso Soup. https://web-japan.org/kidsweb/cook/misoshiru/ ; https://www.kikkoman.com/en/culture/foodforum/close-up-japan/34-4.html",
-      "imageStatus": "Pendente: fotografia licenciada ou imagem ilustrativa identificada.",
-      "published": false
+      "imageStatus": "Fotografia Wikimedia Commons; licença verificada e crédito registado.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Miso%20Soup%20001.jpg",
+        "alt": "Sopa miso japonesa com tofu e wakame",
+        "credit": "Ocdp, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miso_Soup_001.jpg",
+        "license": "CC0 1.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "int-040",
@@ -380,8 +452,16 @@
       ],
       "notes": "O mole poblano tradicional tem muitas variações e pode incluir mais tipos de malagueta, especiarias, sementes e ingredientes regionais. Esta é uma versão doméstica reduzida, não uma receita histórica definitiva. O chocolate deve complementar, não adoçar o molho. Ao preparar malaguetas, evite tocar nos olhos e lave bem as mãos.",
       "source": "Museo Casa del Mendrugo / Google Arts & Culture, Traditional Cuisine in Puebla. https://artsandculture.google.com/story/traditional-cuisine-in-puebla-museo-casa-del-mendrugo/6gVhYUtPeqfDLA",
-      "imageStatus": "Pendente: fotografia licenciada ou imagem ilustrativa identificada.",
-      "published": false
+      "imageStatus": "Fotografia Wikimedia Commons; licença verificada e crédito registado.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mole%20poblano%2C%20M%C3%A9xico.JPG",
+        "alt": "Mole poblano tradicional de Puebla, México",
+        "credit": "Adrián Cerón, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mole_poblano,_México.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseVerified": true
+      }
     }
   ],
   "schema": {
