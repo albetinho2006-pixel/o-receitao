@@ -1,29 +1,15 @@
 # Fluxo editorial do O Receitão
 
-## Regra de publicação
-Os ficheiros `recipes-batch-XX.json` são rascunhos. O campo de lote `published` deve permanecer `false` até existir revisão editorial. Cada receita só pode ser publicada quando tiver:
-- ingredientes e passos revistos;
-- tempos e porções coerentes;
-- fotografia real autorizada para utilização;
-- URL de origem da fotografia, licença e crédito;
-- campo individual `published: true`.
+Os três lotes são rascunhos. Cada receita só pode ter `published: true` depois da revisão culinária e de possuir fotografia real autorizada.
 
-Não usar imagens geradas por IA como substituto de fotografia real. Não copiar imagens encontradas na pesquisa sem confirmar a licença.
+Formato da imagem: `image: { url, alt, credit, sourceUrl, license, licenseVerified: true }`.
 
-## Verificação local
-Executar na raiz do repositório:
+Não utilizar imagens geradas por IA nem fotografias sem licença confirmada.
 
+## Validação e geração
+Na raiz do repositório, com Node.js:
 ```bash
 node scripts/validate-recipes.mjs > relatorio-validacao.txt 2>&1
+node scripts/build-published-recipes.mjs > relatorio-geracao.txt 2>&1
 ```
-
-O relatório é texto simples e não deve conter tokens, passwords ou segredos.
-
-## Estado inicial
-- 3 lotes editoriais.
-- 30 receitas em rascunho.
-- Nenhuma das 30 receitas está autorizada para publicação.
-- As seis receitas antigas continuam a ser o catálogo público.
-
-## Próxima fase
-Depois de cada fotografia e receita serem validadas, o processo de construção poderá gerar páginas estáticas individuais, catálogo, dados estruturados Recipe e sitemap. A geração deve incluir apenas receitas com `published: true` e todos os campos de imagem/licença preenchidos.
+O gerador cria páginas HTML individuais e actualiza o sitemap apenas para receitas aprovadas com imagem licenciada, crédito e fonte. Os relatórios não devem conter segredos.
