@@ -22,3 +22,15 @@ As imagens desta versão são fotografias servidas pelo Unsplash. Antes do lanç
 - Testar acessibilidade, desempenho e dispositivos.
 
 Esta é uma base inicial, não uma versão final pronta para monetização.
+
+## Fotografia e fontes (versão de desenvolvimento)
+
+As fotografias atualmente usadas são imagens alojadas em `images.unsplash.com`, escolhidas para corresponder melhor aos pratos:
+- Arroz com frango: Claudio Schwarz — https://unsplash.com/photos/a-bowl-filled-with-rice-and-meat-on-top-of-a-table-QO6xesth1js
+- Massa cremosa: pesquisa de fotografias Unsplash — https://unsplash.com/s/photos/creamy-pasta
+- Ovos: Amirali Mirhashemian — https://unsplash.com/photos/egg-omelet-4gmBIFraSuE
+- Feijão em tomate: Tommao Wang — https://unsplash.com/photos/white-beans-in-tomato-sauce-served-in-a-white-bowl-IcSyeAnOj6k
+- Peixe assado: pesquisa de fotografias Unsplash — https://unsplash.com/s/photos/roasted-fish
+- Panquecas: Sam Moghadam Khamseh — https://unsplash.com/photos/pancakes-with-strawberries-and-blueberries-on-top-yxZSAjyToP4
+
+Antes de produção, verificar cada imagem individualmente, confirmar correspondência visual, licença e atribuição aplicável. Os links de pesquisa são referências temporárias de seleção, não confirmação da fotografia final.
