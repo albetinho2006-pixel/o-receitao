@@ -42,9 +42,10 @@ Antes de produção, verificar cada imagem individualmente, confirmar correspond
 - As páginas incluem título, descrição, conteúdo visível e dados estruturados `Recipe` em JSON-LD.
 - `receitas/index.html` funciona como índice navegável para o catálogo.
 - Os cartões da página inicial ligam diretamente às páginas completas; a pré-visualização em modal continua disponível.
-- `robots.txt` permite a indexação pública.
-- O sitemap XML e as URLs canónicas ficam pendentes até existir um domínio definitivo. Não foi inventado um domínio temporário.
+- `robots.txt` permite a indexação pública e aponta para `sitemap.xml`.
+- `sitemap.xml` lista a página inicial, o catálogo e as seis receitas.
+- A página inicial, o catálogo e as páginas de receita incluem URLs canónicas no domínio de produção gratuito `o-receitao.vercel.app`; podem ser atualizadas se for ligado um domínio próprio.
 
 ## Estado de validação
 
-As alterações foram publicadas no branch `main`. Os ficheiros foram relidos através do GitHub para confirmar a presença das páginas, ligações e dados estruturados. Ainda falta executar testes num navegador real, verificar visualmente todas as fotografias e testar a experiência em telemóveis e computadores antes do lançamento.
+As alterações foram publicadas no branch `main`. Os ficheiros foram relidos através do GitHub para confirmar a presença das páginas, ligações e dados estruturados. A página inicial e uma página de receita foram verificadas com resposta HTTP 200; o sitemap e todas as rotas continuam sujeitos a validação após o novo deploy. A inspeção visual das fotografias e os testes interativos em navegador real ainda estão pendentes.
