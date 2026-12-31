@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# O sitemap.xml sera adicionado quando o dominio publico definitivo estiver configurado.
