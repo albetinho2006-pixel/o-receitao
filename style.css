@@ -5,3 +5,6 @@
 .skip-link{position:absolute;left:12px;top:-60px;z-index:100;background:var(--yellow);color:var(--g);padding:12px 16px;font-weight:700}.skip-link:focus{top:10px}.image-fallback{object-fit:contain!important;padding:24px;background:linear-gradient(135deg,#e7e0d2,#f7f1e7)!important}.recipe-photo:has(.image-fallback)::after{content:"Fotografia temporariamente indisponível";position:absolute;left:12px;right:12px;bottom:12px;text-align:center;color:var(--g);font-size:10px;font-weight:700;background:#fff9efdd;padding:8px}.dialog-photo .image-fallback{width:100%;height:100%}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
 .footer-legal{display:flex;gap:16px;flex-wrap:wrap}.footer-legal a{color:#73796f;font-size:9px}.footer-legal a:hover{color:var(--coral)}@media(max-width:760px){.footer-legal{width:100%;order:4;gap:14px}}
+
+/* A fotografia e o título abrem diretamente a receita completa */
+.recipe-image-link{display:block;width:100%;height:100%;cursor:pointer}.recipe-image-link:focus-visible,.recipe-info h3 a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}.recipe-info h3 a:hover{color:var(--coral)}
