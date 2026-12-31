@@ -4,7 +4,7 @@
   "status": "editorial-draft",
   "createdAt": "2026-12-31",
   "published": false,
-  "purpose": "Dez receitas originais em rascunho editorial. Ainda não integrar no catálogo público até revisão culinária e validação de fotografia/licença.",
+  "purpose": "Dez receitas originais em rascunho editorial. Ainda não integrar no catálogo público até revisão culinária e validação de fotografia/licença. Os tempos de descanso, marinada e fermentação são contabilizados separadamente em restMinutes e incluídos em totalMinutes.",
   "schema": {
     "id": "string",
     "slug": "string",
@@ -22,7 +22,8 @@
     "notes": "string",
     "source": "string",
     "sourceUrl": "url",
-    "imageStatus": "string"
+    "imageStatus": "string",
+    "restMinutes": "number (optional; resting, marinating or fermentation time)"
   },
   "recipes": [
     {
@@ -347,7 +348,7 @@
       "slug": "fumbua-com-ginguba",
       "name": "Fúmbua com ginguba",
       "origin": "Norte de Angola",
-      "category": "Vegetariana",
+      "category": "Peixe e marisco",
       "servings": 4,
       "prepMinutes": 20,
       "cookMinutes": 55,
@@ -373,7 +374,7 @@
         "Acrescente água suficiente para permitir a cozedura, tape e cozinhe em lume brando durante 35 a 45 minutos, mexendo de vez em quando.",
         "Confirme que as folhas estão completamente tenras, ajuste o sal e sirva com funge ou banana-pão cozida."
       ],
-      "notes": "A fúmbua deve ser de origem alimentar conhecida e preparada segundo as instruções do fornecedor. Se usar peixe seco, prove antes de adicionar sal.",
+      "notes": "A fúmbua deve ser de origem alimentar conhecida e preparada segundo as instruções do fornecedor. Se usar peixe seco, prove antes de adicionar sal. Como a versão apresentada inclui peixe seco opcional, a categoria foi alterada para não a apresentar como estritamente vegetariana. Para uma versão vegetariana, omita o peixe seco.",
       "source": "Embaixada da República de Angola no Japão, Gastronomia Angolana; receita adaptada.",
       "sourceUrl": "https://www.angola.or.jp/pt/angolan_cuisine-pt/",
       "imageStatus": "Pendente: selecionar fotografia real com licença e crédito verificados."

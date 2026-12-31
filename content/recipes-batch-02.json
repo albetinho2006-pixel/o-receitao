@@ -4,7 +4,7 @@
   "status": "editorial-draft",
   "createdAt": "2026-12-31",
   "published": false,
-  "purpose": "Dez receitas originais de inspiração africana em rascunho editorial. Não integrar no catálogo público antes de revisão culinária e validação de fotografia/licença.",
+  "purpose": "Dez receitas originais de inspiração africana em rascunho editorial. Não integrar no catálogo público antes de revisão culinária e validação de fotografia/licença. Os tempos de descanso, marinada e fermentação são contabilizados separadamente em restMinutes e incluídos em totalMinutes.",
   "recipes": [
     {
       "id": "afr-011",
@@ -88,7 +88,7 @@
       "servings": 4,
       "prepMinutes": 25,
       "cookMinutes": 45,
-      "totalMinutes": 70,
+      "totalMinutes": 190,
       "difficulty": "Média",
       "description": "Frango marinado em limão e mostarda, cozinhado lentamente com cebola.",
       "ingredients": [
@@ -110,10 +110,11 @@
         "Junte as cebolas e cozinhe até amolecerem.",
         "Adicione marinada, louro e caldo. Tape e cozinhe até o frango estar completamente cozido, cerca de 30 a 35 minutos."
       ],
-      "notes": "Mantenha o frango refrigerado durante a marinada. Ferva completamente qualquer marinada que vá para o tacho.",
+      "notes": "Mantenha o frango refrigerado durante a marinada. Ferva completamente qualquer marinada que vá para o tacho. O tempo total inclui pelo menos 2 horas de marinada no frigorífico.",
       "source": "Receita original inspirada no yassa senegalês.",
       "sourceUrl": "",
-      "imageStatus": "Pendente: fotografia real e licença por verificar."
+      "imageStatus": "Pendente: fotografia real e licença por verificar.",
+      "restMinutes": 120
     },
     {
       "id": "afr-014",
@@ -303,7 +304,7 @@
       "servings": 8,
       "prepMinutes": 20,
       "cookMinutes": 20,
-      "totalMinutes": 40,
+      "totalMinutes": 85,
       "difficulty": "Média",
       "description": "Pequenos pães doces fritos, aromatizados com cardamomo e coco.",
       "ingredients": [
@@ -324,10 +325,11 @@
         "Frite em óleo a temperatura média, poucas peças de cada vez, virando para dourar.",
         "Escorra em papel absorvente e deixe arrefecer ligeiramente."
       ],
-      "notes": "Óleo demasiado quente queima o exterior antes de cozer o interior. Tenha cuidado com frituras.",
+      "notes": "Óleo demasiado quente queima o exterior antes de cozer o interior. Tenha cuidado com frituras. O tempo total inclui cerca de 45 minutos de levedação.",
       "source": "Receita original inspirada nos mandazi da África Oriental.",
       "sourceUrl": "",
-      "imageStatus": "Pendente: fotografia real e licença por verificar."
+      "imageStatus": "Pendente: fotografia real e licença por verificar.",
+      "restMinutes": 45
     },
     {
       "id": "afr-020",
@@ -361,5 +363,8 @@
       "sourceUrl": "",
       "imageStatus": "Pendente: fotografia real e licença por verificar."
     }
-  ]
+  ],
+  "schema": {
+    "restMinutes": "number (optional; resting, marinating or fermentation time)"
+  }
 }

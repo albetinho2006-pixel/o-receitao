@@ -4,7 +4,7 @@
   "status": "editorial-draft",
   "createdAt": "2026-12-31",
   "published": false,
-  "purpose": "Dez receitas africanas e internacionais em rascunho editorial. Não integrar no catálogo público antes de revisão culinária e validação de fotografia/licença.",
+  "purpose": "Dez receitas africanas e internacionais em rascunho editorial. Não integrar no catálogo público antes de revisão culinária e validação de fotografia/licença. Os tempos de descanso, marinada e fermentação são contabilizados separadamente em restMinutes e incluídos em totalMinutes.",
   "recipes": [
     {
       "id": "afr-021",
@@ -160,27 +160,29 @@
       "servings": 6,
       "prepMinutes": 15,
       "cookMinutes": 20,
-      "totalMinutes": 720,
+      "totalMinutes": 755,
       "difficulty": "Média",
       "description": "Pão fino e esponjoso de massa fermentada, preparado numa versão doméstica.",
       "ingredients": [
         "250 g de farinha de teff",
         "250 ml de água, mais o necessário",
         "1/4 colher de chá de fermento seco de padeiro",
-        "1 pitada de sal"
+        "1 pitada de sal",
+        "100 ml de água adicional para ajustar a consistência, aproximadamente"
       ],
       "steps": [
         "Misture farinha de teff, água e fermento até obter uma massa líquida homogénea.",
         "Tape e deixe fermentar à temperatura ambiente durante 12 a 24 horas, até surgirem bolhas e aroma ligeiramente ácido.",
-        "Mexa a massa e ajuste com água até ficar semelhante a uma massa fina de crepes.",
+        "Mexa a massa e ajuste com a água adicional, pouco a pouco, até ficar semelhante a uma massa fina de crepes.",
         "Aqueça uma frigideira antiaderente em lume médio-baixo.",
         "Verta uma concha de massa e rode a frigideira para formar um disco fino. Não vire.",
         "Tape e cozinhe até a superfície ficar cheia de pequenos furos e perder o aspeto húmido.",
         "Retire cuidadosamente e repita com a restante massa."
       ],
-      "notes": "A fermentação depende da temperatura ambiente. Se aparecer bolor ou cheiro desagradável, descarte a massa. A injera tradicional pode usar fermentação natural e técnicas próprias.",
+      "notes": "A fermentação depende da temperatura ambiente. Se aparecer bolor ou cheiro desagradável, descarte a massa. A injera tradicional pode usar fermentação natural e técnicas próprias. O tempo total considera a fermentação mínima de 12 horas; em ambiente mais frio pode aproximar-se de 24 horas (tempo total aproximado de 12 h 35 min a 24 h 35 min).",
       "source": "Método doméstico simplificado inspirado na injera etíope.",
-      "imageStatus": "Pendente: fotografia real e licença por verificar."
+      "imageStatus": "Pendente: fotografia real e licença por verificar.",
+      "restMinutes": 720
     },
     {
       "id": "afr-026",
@@ -202,7 +204,7 @@
         "1 colher de chá de caril",
         "1/2 colher de chá de cominhos",
         "1 colher de sopa de óleo",
-        "2 colheres de sopa de água e farinha para selar",
+        "1 colher de sopa de farinha e 2 colheres de sopa de água para selar",
         "Óleo para fritar ou pincelar",
         "Sal q.b."
       ],
@@ -210,7 +212,7 @@
         "Aqueça uma colher de óleo e refogue a cebola.",
         "Junte caril, cominhos e ervilhas e cozinhe 3 minutos.",
         "Adicione batata, sal e misture até obter um recheio firme. Deixe arrefecer.",
-        "Coloque uma porção de recheio numa tira de massa e dobre em triângulos, fechando a ponta com pasta de farinha e água.",
+        "Coloque uma porção de recheio numa tira de massa e dobre em triângulos, fechando a ponta com uma pasta feita com a farinha e a água indicadas.",
         "Repita até terminar o recheio.",
         "Frite em óleo moderado até dourar ou pincele com óleo e asse a 200 °C até ficarem crocantes."
       ],
@@ -353,5 +355,8 @@
       "source": "Receita original de O Receitão.",
       "imageStatus": "Pendente: fotografia real e licença por verificar."
     }
-  ]
+  ],
+  "schema": {
+    "restMinutes": "number (optional; resting, marinating or fermentation time)"
+  }
 }
