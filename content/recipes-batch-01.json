@@ -195,7 +195,16 @@
       "notes": "Segurança alimentar: as folhas de mandioca contêm compostos naturais que exigem preparação e cozedura adequadas. Nunca consumir cruas nem substituir por folhas não identificadas; seguir as instruções do fornecedor e cozinhar completamente.",
       "source": "Embaixada da República de Angola no Japão, Gastronomia Angolana; preparação adaptada.",
       "sourceUrl": "https://www.angola.or.jp/pt/angolan_cuisine-pt/",
-      "imageStatus": "Pendente: selecionar fotografia real com licença e crédito verificados."
+      "imageStatus": "Fotografia Wikimedia Commons com licença verificada; autor, origem e licença registados.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kizaka%20de%20Cabinda.JPG",
+        "alt": "Kizaka tradicional de Cabinda com folhas de mandioca, peixe e feijão",
+        "credit": "Ludmila.bose, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kizaka_de_Cabinda.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "ang-005",

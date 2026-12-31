@@ -252,7 +252,16 @@
       "notes": "Verifique alergias a amendoim. Dilua com caldo quente se engrossar demasiado.",
       "source": "Receita original inspirada em sopas oeste-africanas.",
       "sourceUrl": "",
-      "imageStatus": "Pendente: fotografia real e licença por verificar."
+      "imageStatus": "Fotografia Wikimedia Commons com licença verificada; autor, origem e licença registados.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Groundnut%20Soup.JPG",
+        "alt": "Sopa oeste-africana de amendoim",
+        "credit": "Blackmapapa, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Groundnut_Soup.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "afr-017",
@@ -320,7 +329,16 @@
       "notes": "Evite cozinhar demasiado para preservar a textura.",
       "source": "Receita original inspirada no acompanhamento queniano sukuma wiki.",
       "sourceUrl": "",
-      "imageStatus": "Pendente: fotografia real e licença por verificar."
+      "imageStatus": "Fotografia Wikimedia Commons com licença verificada; autor, origem e licença registados.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Collard%20greens%2C%20sukuma%20wiki.jpg",
+        "alt": "Sukuma wiki, couve salteada tradicional da África Oriental",
+        "credit": "Ssemmanda will, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Collard_greens,_sukuma_wiki.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "afr-019",
@@ -355,8 +373,17 @@
       "notes": "Óleo demasiado quente queima o exterior antes de cozer o interior. Tenha cuidado com frituras. O tempo total inclui cerca de 45 minutos de levedação.",
       "source": "Receita original inspirada nos mandazi da África Oriental.",
       "sourceUrl": "",
-      "imageStatus": "Pendente: fotografia real e licença por verificar.",
-      "restMinutes": 45
+      "imageStatus": "Fotografia Wikimedia Commons com licença verificada; autor, origem e licença registados.",
+      "restMinutes": 45,
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mandazi.jpg",
+        "alt": "Mandazi, pão doce frito da África Oriental",
+        "credit": "neajjean, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mandazi.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "afr-020",

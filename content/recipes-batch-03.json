@@ -42,7 +42,16 @@
       ],
       "notes": "Confirme que a carne fica completamente cozinhada. O chutney pode ser substituído por uma pequena colher de compota pouco doce.",
       "source": "Receita original de inspiração sul-africana.",
-      "imageStatus": "Pendente: fotografia real e licença por verificar."
+      "imageStatus": "Fotografia Wikimedia Commons com licença verificada; autor, origem e licença registados.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bobotie%2C%20South%20African%20dish.jpg",
+        "alt": "Bobotie sul-africano servido com arroz e chutney",
+        "credit": "Olga Ernst, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bobotie,_South_African_dish.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "afr-022",
@@ -80,7 +89,16 @@
       ],
       "notes": "O caril deve ficar espesso para não encharcar demasiado o pão. Ajuste o picante ao gosto.",
       "source": "Receita original inspirada no bunny chow de Durban.",
-      "imageStatus": "Pendente: fotografia real e licença por verificar."
+      "imageStatus": "Fotografia Wikimedia Commons com licença verificada; autor, origem e licença registados.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chicken%20Curry%20Bunny%20Chow.JPG",
+        "alt": "Bunny chow sul-africano recheado com caril de frango",
+        "credit": "Lucinda jolly, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Curry_Bunny_Chow.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "afr-023",
@@ -114,7 +132,16 @@
       ],
       "notes": "As folhas tradicionais de ndolé podem exigir preparação específica. Não use folhas silvestres não identificadas; a alternativa de espinafres e chicória é mais simples.",
       "source": "Receita caseira adaptada, inspirada no ndolé camaronês.",
-      "imageStatus": "Pendente: fotografia real e licença por verificar."
+      "imageStatus": "Fotografia Wikimedia Commons com licença verificada; autor, origem e licença registados.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ndole%20and%20Ripe%20Plantains.jpg",
+        "alt": "Ndolé camaronês servido com banana-pão madura",
+        "credit": "Giftcup, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ndole_and_Ripe_Plantains.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "afr-024",
@@ -149,7 +176,16 @@
       ],
       "notes": "A textura pode variar conforme a moagem das sementes. Use sementes alimentares próprias para egusi.",
       "source": "Receita original simplificada inspirada na sopa egusi.",
-      "imageStatus": "Pendente: fotografia real e licença por verificar."
+      "imageStatus": "Fotografia Wikimedia Commons com licença verificada; autor, origem e licença registados.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nigeria%20egusi.jpg",
+        "alt": "Sopa egusi nigeriana",
+        "credit": "Antoshananarivo, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nigeria_egusi.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "afr-025",
