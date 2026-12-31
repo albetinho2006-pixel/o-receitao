@@ -300,7 +300,16 @@
       ],
       "notes": "A proporção de água depende da moagem. O ugali deve ficar firme, mas não seco nem com farinha crua.",
       "source": "Receita original de acompanhamento inspirada no ugali da África Oriental.",
-      "imageStatus": "Pendente: fotografia real e licença por verificar."
+      "imageStatus": "Fotografia Wikimedia Commons com licença aberta verificada; crédito e origem registados.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ugali%2020251129%20163844.jpg",
+        "alt": "Ugali, preparação tradicional de farinha de milho",
+        "credit": "Josefito123, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ugali_20251129_163844.jpg",
+        "license": "CC0 1.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "afr-028",

@@ -131,8 +131,17 @@
       "notes": "Mantenha o frango refrigerado durante a marinada. Ferva completamente qualquer marinada que vá para o tacho. O tempo total inclui pelo menos 2 horas de marinada no frigorífico.",
       "source": "Receita original inspirada no yassa senegalês.",
       "sourceUrl": "",
-      "imageStatus": "Pendente: fotografia real e licença por verificar.",
-      "restMinutes": 120
+      "imageStatus": "Fotografia Wikimedia Commons com licença aberta verificada; crédito e origem registados.",
+      "restMinutes": 120,
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Poulet%20Yassa.JPG",
+        "alt": "Frango yassa senegalês com cebola, limão, mostarda e arroz",
+        "credit": "Kinesira, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poulet_Yassa.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "afr-014",
