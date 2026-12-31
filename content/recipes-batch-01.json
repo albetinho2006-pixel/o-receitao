@@ -63,7 +63,16 @@
       "notes": "O peixe seco pode já conter bastante sal; prove antes de acrescentar mais. As folhas devem ser próprias para consumo e bem lavadas.",
       "source": "Embaixada da República de Angola no Japão, Gastronomia Angolana; receita adaptada e redigida de forma original.",
       "sourceUrl": "https://www.angola.or.jp/pt/angolan_cuisine-pt/",
-      "imageStatus": "Pendente: selecionar fotografia real com licença e crédito verificados."
+      "imageStatus": "Imagem com licença aberta verificada; crédito e licença registados.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Calulu.jpg",
+        "alt": "Calulu de peixe angolano servido numa travessa",
+        "credit": "elingunnur, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calulu.jpg",
+        "license": "CC BY 3.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "ang-002",
@@ -386,7 +395,16 @@
       "notes": "A fúmbua deve ser de origem alimentar conhecida e preparada segundo as instruções do fornecedor. Se usar peixe seco, prove antes de adicionar sal. Como a versão apresentada inclui peixe seco opcional, a categoria foi alterada para não a apresentar como estritamente vegetariana. Para uma versão vegetariana, omita o peixe seco.",
       "source": "Embaixada da República de Angola no Japão, Gastronomia Angolana; receita adaptada.",
       "sourceUrl": "https://www.angola.or.jp/pt/angolan_cuisine-pt/",
-      "imageStatus": "Pendente: selecionar fotografia real com licença e crédito verificados."
+      "imageStatus": "Imagem com licença aberta verificada; crédito e licença registados.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Funbua.jpg",
+        "alt": "Prato tradicional de funbua",
+        "credit": "Vitória213, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Funbua.jpg",
+        "license": "CC0 1.0",
+        "licenseVerified": true
+      }
     }
   ]
 }

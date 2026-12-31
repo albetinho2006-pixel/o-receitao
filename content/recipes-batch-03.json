@@ -1,10 +1,10 @@
 {
   "project": "O Receitão",
   "batch": 3,
-  "status": "editorial-draft",
+  "status": "partially-published",
   "createdAt": "2026-12-31",
-  "published": false,
-  "purpose": "Dez receitas africanas e internacionais em rascunho editorial. Não integrar no catálogo público antes de revisão culinária e validação de fotografia/licença. Os tempos de descanso, marinada e fermentação são contabilizados separadamente em restMinutes e incluídos em totalMinutes.",
+  "published": true,
+  "purpose": "Lote parcialmente publicado: apenas receitas com fotografia e licença verificadas ficam visíveis. As restantes continuam em rascunho.",
   "recipes": [
     {
       "id": "afr-021",
@@ -181,8 +181,17 @@
       ],
       "notes": "A fermentação depende da temperatura ambiente. Se aparecer bolor ou cheiro desagradável, descarte a massa. A injera tradicional pode usar fermentação natural e técnicas próprias. O tempo total considera a fermentação mínima de 12 horas; em ambiente mais frio pode aproximar-se de 24 horas (tempo total aproximado de 12 h 35 min a 24 h 35 min).",
       "source": "Método doméstico simplificado inspirado na injera etíope.",
-      "imageStatus": "Pendente: fotografia real e licença por verificar.",
-      "restMinutes": 720
+      "imageStatus": "Imagem com licença aberta verificada; crédito e licença registados.",
+      "restMinutes": 720,
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Injera.jpg",
+        "alt": "Injera tradicional etíope",
+        "credit": "Lelaw Wondimu, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Injera.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "afr-026",

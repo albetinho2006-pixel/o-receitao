@@ -159,7 +159,16 @@
       "notes": "Folhas de mandioca cruas ou mal processadas podem ser tóxicas. Use produto alimentar preparado e siga as instruções do fornecedor.",
       "source": "Receita original inspirada na matapa moçambicana.",
       "sourceUrl": "",
-      "imageStatus": "Pendente: fotografia real e licença por verificar."
+      "imageStatus": "Imagem com licença aberta verificada; crédito e licença registados.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Matapa.jpg",
+        "alt": "Matapa moçambicana preparada com folhas de mandioca",
+        "credit": "PrestigiousSwazi, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matapa.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "afr-015",
@@ -198,7 +207,16 @@
       "notes": "A cachupa tem muitas variantes regionais. Esta é uma versão vegetariana simplificada.",
       "source": "Receita original de inspiração cabo-verdiana.",
       "sourceUrl": "",
-      "imageStatus": "Pendente: fotografia real e licença por verificar."
+      "imageStatus": "Imagem com licença aberta verificada; crédito e licença registados.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cachupa_2.jpg",
+        "alt": "Prato tradicional de cachupa cabo-verdiana",
+        "credit": "Xandu, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cachupa_2.jpg",
+        "license": "Domínio público",
+        "licenseVerified": true
+      }
     },
     {
       "id": "afr-016",
@@ -370,7 +388,16 @@
       "notes": "A farinha pode absorver água de forma diferente; ajuste gradualmente.",
       "source": "Receita original inspirada em chapati da África Oriental.",
       "sourceUrl": "",
-      "imageStatus": "Pendente: fotografia real e licença por verificar."
+      "imageStatus": "Imagem com licença aberta verificada; crédito e licença registados.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chapati_kenya.jpg",
+        "alt": "Chapati tradicional da África Oriental",
+        "credit": "safaritravelplus, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chapati_kenya.jpg",
+        "license": "CC0 1.0",
+        "licenseVerified": true
+      }
     }
   ],
   "schema": {
