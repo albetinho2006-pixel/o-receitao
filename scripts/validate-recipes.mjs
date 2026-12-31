@@ -57,7 +57,8 @@ for (const file of batchFiles) {
     ids.add(recipe.id);
     slugs.add(recipe.slug);
 
-    const imageReady = recipe.image && recipe.imageLicense && recipe.imageCredit && recipe.imageSourceUrl;
+    const image = recipe.image;
+    const imageReady = image && image.licenseVerified === true && image.url && image.credit && image.sourceUrl;
     if (!imageReady) warnings.push(`${label}: fotografia/licença/crédito ainda não validados; não publicar`);
     if (recipe.published === true && !imageReady) errors.push(`${label}: publicação bloqueada sem fotografia licenciada e crédito`);
   }
