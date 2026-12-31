@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 const root=process.cwd(),base="https://o-receitao.vercel.app",files=["content/recipes-batch-01.json","content/recipes-batch-02.json","content/recipes-batch-03.json"],ready=[],errors=[];
-const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",\"":"&quot;"}[c]));
+const esc=s=>String(s??"").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
 for(const f of files){const b=JSON.parse(fs.readFileSync(path.join(root,f),"utf8"));for(const r of b.recipes||[]){if(r.published!==true)continue;const i=r.image;if(!r.slug||!r.name||!r.description||!r.ingredients?.length||!r.steps?.length||!i||i.licenseVerified!==true||!i.url||!i.credit||!i.sourceUrl){errors.push((r.id||r.name)+": dados ou licença da imagem incompletos");continue;}if(!/^https:\/\//.test(i.url)||!/^https:\/\//.test(i.sourceUrl)){errors.push(r.slug+": URL inválido");continue;}ready.push(r);}}
 if(errors.length){console.error(errors.join("\n"));process.exit(1);}
 for(const r of ready){const i=r.image,u=base+"/receitas/"+r.slug+".html",schema={"@context":"https://schema.org","@type":"Recipe",name:r.name,description:r.description,image:[i.url],author:{"@type":"Organization",name:"O Receitão"},prepTime:"PT"+r.prepMinutes+"M",cookTime:"PT"+r.cookMinutes+"M",totalTime:"PT"+r.totalMinutes+"M",recipeYield:r.servings+" porções",recipeIngredient:r.ingredients,recipeInstructions:r.steps.map((x,n)=>({"@type":"HowToStep",position:n+1,text:x}))};
