@@ -413,7 +413,16 @@
       "notes": "Use apenas folhas comestíveis bem identificadas. O tempo de cozedura depende da variedade e maturidade das folhas.",
       "source": "Embaixada da República de Angola no Japão, descrição da machanana; receita adaptada.",
       "sourceUrl": "https://www.angola.or.jp/pt/angolan_cuisine-pt/",
-      "imageStatus": "Pendente: selecionar fotografia real com licença e crédito verificados."
+      "imageStatus": "Fotografia real de folhas de amaranto cozidas, correspondentes à alternativa jimboa indicada na receita; licença CC BY-SA 4.0 verificada.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bowl%20of%20amaranthus%20vegetables%20%28pigweed%29.jpg",
+        "alt": "Folhas de amaranto cozidas, servidas numa tigela",
+        "credit": "Queen Asali, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bowl_of_amaranthus_vegetables_(pigweed).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "ang-010",
