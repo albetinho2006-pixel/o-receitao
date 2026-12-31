@@ -11,7 +11,7 @@ Website inicial de receitas com identidade editorial premium e interface respons
 - Favoritos guardados localmente no navegador.
 
 ## Fotografias e publicação
-As imagens desta versão são fotografias servidas pelo Unsplash. Antes do lançamento comercial, confirmar individualmente origem, licença aplicável, disponibilidade e correspondência de cada fotografia com a receita. Substituir qualquer imagem que não represente corretamente o prato. Não usar imagens geradas por IA como substituto de fotografia culinária real.
+As imagens desta versão são fotografias servidas pelo Unsplash. Antes do lançamento comercial, confirmar individualmente origem, licença aplicável, disponibilidade e correspondência de cada fotografia com a receita. Substituir qualquer imagem que não represente corretamente o prato. Quando não existir fotografia real adequada e com licença confirmada, pode ser usada uma imagem gerada por IA, desde que seja identificada como ilustrativa e nunca apresentada como fotografia real.
 
 ## Antes do lançamento público
 - Rever e testar receitas, quantidades e tempos.
