@@ -246,7 +246,16 @@
       "notes": "Não adicione ingredientes ácidos antes de o feijão amaciar. Ajuste a água para obter um caldo mais ou menos espesso.",
       "source": "Embaixada da República de Angola no Japão, descrição do mufete e do feijão de óleo de palma; receita adaptada.",
       "sourceUrl": "https://www.angola.or.jp/pt/angolan_cuisine-pt/",
-      "imageStatus": "Pendente: selecionar fotografia real com licença e crédito verificados."
+      "imageStatus": "Fotografia de prato de feijão angolano com licença CC0 verificada; crédito e origem registados.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prato%20de%20feij%C3%A3o.jpg",
+        "alt": "Prato de feijão fotografado em Angola",
+        "credit": "Sniper 242, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prato_de_feij%C3%A3o.jpg",
+        "license": "CC0 1.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "ang-006",
@@ -350,7 +359,16 @@
       "notes": "Adicione o peixe apenas quando os tubérculos estiverem quase cozidos para evitar que se desfaça.",
       "source": "Embaixada da República de Angola no Japão, descrição do caldo de peixe; receita adaptada.",
       "sourceUrl": "https://www.angola.or.jp/pt/angolan_cuisine-pt/",
-      "imageStatus": "Pendente: selecionar fotografia real com licença e crédito verificados."
+      "imageStatus": "Fotografia de caldo de peixe com licença CC0 verificada; crédito e origem registados.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caldo%20de%20peixe.jpg",
+        "alt": "Caldo de peixe angolano",
+        "credit": "Vitória213, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caldo_de_peixe.jpg",
+        "license": "CC0 1.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "ang-009",

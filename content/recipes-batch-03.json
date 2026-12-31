@@ -434,7 +434,16 @@
       ],
       "notes": "Para evitar que o abacate escureça, misture-o com o sumo de limão pouco antes de servir.",
       "source": "Receita original de O Receitão.",
-      "imageStatus": "Pendente: fotografia real e licença por verificar."
+      "imageStatus": "Fotografia de salada de feijão com abacate; licença CC BY-SA 4.0 verificada e crédito registado.",
+      "published": true,
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beans%20salad.jpg",
+        "alt": "Salada de feijão com abacate",
+        "credit": "Salma kyari, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beans_salad.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseVerified": true
+      }
     }
   ],
   "schema": {
