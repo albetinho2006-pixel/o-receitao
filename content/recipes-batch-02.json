@@ -1,10 +1,10 @@
 {
   "project": "O Receitão",
   "batch": 2,
-  "status": "editorial-draft",
+  "status": "partially-published",
   "createdAt": "2026-12-31",
-  "published": false,
-  "purpose": "Dez receitas originais de inspiração africana em rascunho editorial. Não integrar no catálogo público antes de revisão culinária e validação de fotografia/licença. Os tempos de descanso, marinada e fermentação são contabilizados separadamente em restMinutes e incluídos em totalMinutes.",
+  "published": true,
+  "purpose": "Lote parcialmente publicado: apenas receitas com fotografia e licença verificadas ficam visíveis. As restantes continuam em rascunho.",
   "recipes": [
     {
       "id": "afr-011",
@@ -43,7 +43,16 @@
       "notes": "O líquido pode variar conforme o arroz. Há versões regionais diferentes.",
       "source": "Receita original de inspiração oeste-africana.",
       "sourceUrl": "",
-      "imageStatus": "Pendente: fotografia real e licença por verificar."
+      "imageStatus": "Fotografia Pexels com licença gratuita para uso comercial verificada.",
+      "published": true,
+      "image": {
+        "url": "https://images.pexels.com/photos/17952748/pexels-photo-17952748.jpeg?cs=srgb&dl=pexels-saizstudio-17952748.jpg&fm=jpg",
+        "alt": "Jollof rice da África Ocidental servido com banana-pão frita",
+        "credit": "Studio Saiz / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/fried-cubes-and-rice-on-white-plate-17952748/",
+        "license": "Pexels License",
+        "licenseVerified": true
+      }
     },
     {
       "id": "afr-012",

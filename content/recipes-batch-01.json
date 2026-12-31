@@ -1,10 +1,10 @@
 {
   "project": "O Receitão",
   "batch": 1,
-  "status": "editorial-draft",
+  "status": "partially-published",
   "createdAt": "2026-12-31",
-  "published": false,
-  "purpose": "Dez receitas originais em rascunho editorial. Ainda não integrar no catálogo público até revisão culinária e validação de fotografia/licença. Os tempos de descanso, marinada e fermentação são contabilizados separadamente em restMinutes e incluídos em totalMinutes.",
+  "published": true,
+  "purpose": "Lote parcialmente publicado: apenas receitas com fotografia e licença verificadas ficam visíveis. As restantes continuam em rascunho.",
   "schema": {
     "id": "string",
     "slug": "string",
@@ -141,7 +141,16 @@
       "notes": "O peixe deve ser mantido refrigerado enquanto marina. O tempo de grelha varia com o tamanho e a espessura.",
       "source": "Embaixada da República de Angola no Japão, Gastronomia Angolana; SUMA Didatic, receita de Mufete; adaptação original.",
       "sourceUrl": "https://www.angola.or.jp/pt/angolan_cuisine-pt/",
-      "imageStatus": "Pendente: selecionar fotografia real com licença e crédito verificados."
+      "imageStatus": "Fotografia licenciada CC BY-SA 4.0, crédito e licença registados.",
+      "published": true,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Mufete_completo.JPG",
+        "alt": "Mufete angolano com peixe grelhado, feijão de óleo de palma, mandioca, batata-doce e banana-pão",
+        "credit": "Jrobal0, Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mufete_completo.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseVerified": true
+      }
     },
     {
       "id": "ang-004",
