@@ -314,7 +314,16 @@
       "notes": "O tempo depende da espécie e espessura. Confirme que o centro está completamente cozinhado.",
       "source": "Receita original inspirada em temperos de piri-piri da África Austral.",
       "sourceUrl": "",
-      "imageStatus": "Pendente: fotografia real e licença por verificar."
+      "imageStatus": "Fotografia real de peixe grelhado com ervas e malaguetas, publicada no Pexels sob a licença gratuita Pexels.",
+      "published": true,
+      "image": {
+        "url": "https://images.pexels.com/photos/37081043/pexels-photo-37081043.jpeg",
+        "alt": "Peixe grelhado servido com ervas frescas e malaguetas",
+        "credit": "Teguh S, Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/delicious-grilled-fish-with-fresh-herbs-37081043/",
+        "license": "Pexels License",
+        "licenseVerified": true
+      }
     },
     {
       "id": "afr-018",
