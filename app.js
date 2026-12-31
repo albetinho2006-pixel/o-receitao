@@ -6,12 +6,46 @@ const recipes=[
 {id:5,name:"Peixe assado com limão e ervas",desc:"Peixe no forno com alho, limão e ervas aromáticas, sem complicações.",time:35,prep:10,cook:25,servings:2,difficulty:"Fácil",category:["Almoço","Jantar"],image:"https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=1100&q=88",alt:"Peixe preparado com limão e acompanhamento",photoBy:"Unsplash contributor",photoUrl:"https://unsplash.com/s/photos/roasted-fish",ingredients:["2 postas de peixe (cerca de 150 a 180 g cada)","1 limão","2 dentes de alho esmagados","1 cebola cortada em rodelas","1 colher de sopa de azeite","Sal, pimenta e salsa a gosto"],steps:["Aquece o forno a 190 °C. Coloca a cebola num tabuleiro próprio para forno.","Tempera o peixe com alho, sal, pimenta e sumo de meio limão.","Dispõe o peixe sobre a cebola, rega com azeite e coloca rodelas do restante limão por cima.","Leva ao forno durante cerca de 20 a 25 minutos, dependendo da espessura das postas.","Confirma que o peixe está opaco e se separa facilmente em lascas. Finaliza com salsa e serve."]},
 {id:6,name:"Panquecas fofas com frutos vermelhos",desc:"Panquecas douradas e macias, perfeitas para um pequeno-almoço especial.",time:20,prep:8,cook:12,servings:3,difficulty:"Fácil",category:["Rápidas","Económicas","Vegetarianas"],image:"https://images.unsplash.com/photo-1598214886806-c87b84b7078b?auto=format&fit=crop&w=1100&q=88",alt:"Pilha de panquecas com morangos e mirtilos",photoBy:"Sam Moghadam Khamseh",photoUrl:"https://unsplash.com/photos/pancakes-with-strawberries-and-blueberries-on-top-yxZSAjyToP4",ingredients:["1 chávena de farinha de trigo (cerca de 125 g)","1 ovo","180 ml de leite","1 colher de sopa de açúcar","1 colher de chá de fermento em pó","1 pitada de sal","1 colher de sopa de óleo ou manteiga derretida","Frutos frescos para servir (opcional)"],steps:["Numa tigela, mistura a farinha, o açúcar, o fermento e o sal.","Noutra tigela, bate o ovo com o leite e o óleo ou manteiga derretida.","Junta os líquidos aos ingredientes secos e mistura apenas até desaparecer a farinha. Pequenos grumos são normais.","Aquece uma frigideira antiaderente em lume médio-baixo e unta muito ligeiramente.","Deita pequenas porções de massa. Vira quando surgirem bolhas à superfície e as bordas começarem a firmar.","Cozinha mais 1 minuto do outro lado. Serve com fruta fresca."]}];
 let category="Todas",term="",saved=[],savedOnly=false;
+async function loadApprovedEditorialRecipes(){
+  const files=["recipes-batch-01.json","recipes-batch-02.json","recipes-batch-03.json"];
+  const approved=[];
+  for(const file of files){
+    try{
+      const response=await fetch("content/"+file,{cache:"no-cache"});
+      if(!response.ok)continue;
+      const batch=await response.json();
+      if(batch.published!==true||!Array.isArray(batch.recipes))continue;
+      for(const item of batch.recipes){
+        const photo=item.image;
+        if(item.published!==true||!photo||photo.licenseVerified!==true||!photo.url||!photo.credit||!photo.sourceUrl)continue;
+        if(!/^https:\/\//i.test(photo.url)||!/^https:\/\//i.test(photo.sourceUrl))continue;
+        approved.push({id:item.id,slug:item.slug,name:item.name,desc:item.description,time:item.totalMinutes,prep:item.prepMinutes,cook:item.cookMinutes,servings:item.servings,difficulty:item.difficulty,category:[item.category],image:photo.url,alt:photo.alt||("Fotografia de "+item.name),photoBy:photo.credit,photoUrl:photo.sourceUrl,ingredients:item.ingredients||[],steps:item.steps||[],origin:item.origin});
+      }
+    }catch(error){console.warn("Não foi possível carregar o lote editorial",file,error);}
+  }
+  const known=new Set(recipes.map(r=>r.id));
+  for(const item of approved)if(!known.has(item.id))recipes.push(item);
+  const holder=document.getElementById("categoryList");
+  const existing=new Set([...holder.querySelectorAll("[data-category]")].map(x=>x.dataset.category));
+  for(const item of approved){
+    const label=item.category[0];
+    if(existing.has(label))continue;
+    existing.add(label);
+    const button=document.createElement("button");
+    button.className="category-chip";
+    button.dataset.category=label;
+    button.textContent=label;
+    holder.appendChild(button);
+  }
+  render();
+}
+
 try{saved=JSON.parse(localStorage.getItem("oreceitao-saved")||"[]");if(!Array.isArray(saved))saved=[]}catch{saved=[]}
 const grid=document.getElementById("recipeGrid"),dialog=document.getElementById("recipeDialog"),toast=document.getElementById("toast");
 function notify(t){toast.textContent=t;toast.classList.add("show");setTimeout(()=>toast.classList.remove("show"),1900)}
 function filtered(){const q=term.trim().toLocaleLowerCase("pt");return recipes.filter(r=>(category==="Todas"||r.category.includes(category))&&(!q||[r.name,r.desc,...r.ingredients,...r.category].join(" ").toLocaleLowerCase("pt").includes(q))&&(!savedOnly||saved.includes(r.id)))}
 function recipeSlug(name){return name.toLocaleLowerCase("pt").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}
-function card(r){const page="receitas/"+recipeSlug(r.name)+".html";return `<article class="recipe-card"><div class="recipe-photo"><a class="recipe-image-link" href="${page}" aria-label="Ver receita: ${r.name}"><img src="${r.image}" alt="${r.alt}" loading="lazy"></a><span class="recipe-tag">${r.category[0]}</span><button class="save-button ${saved.includes(r.id)?"saved":""}" data-save="${r.id}" aria-label="Guardar ou remover favorito">${saved.includes(r.id)?"♥":"♡"}</button></div><div class="recipe-info"><h3><a href="${page}">${r.name}</a></h3><p>${r.desc}</p><div class="recipe-meta"><span>◷ ${r.time} min</span><strong>${r.difficulty}</strong></div><a class="open-recipe" href="${page}">Ver receita completa <span>↗</span></a></div></article>`}
+function card(r){const page=typeof r.id==="number"?"receitas/"+recipeSlug(r.name)+".html":"receitas/receita.html?slug="+encodeURIComponent(r.slug);return `<article class="recipe-card"><div class="recipe-photo"><a class="recipe-image-link" href="${page}" aria-label="Ver receita: ${r.name}"><img src="${r.image}" alt="${r.alt}" loading="lazy"></a><span class="recipe-tag">${r.category[0]}</span><button class="save-button ${saved.includes(r.id)?"saved":""}" data-save="${r.id}" aria-label="Guardar ou remover favorito">${saved.includes(r.id)?"♥":"♡"}</button></div><div class="recipe-info"><h3><a href="${page}">${r.name}</a></h3><p>${r.desc}</p><div class="recipe-meta"><span>◷ ${r.time} min</span><strong>${r.difficulty}</strong></div><a class="open-recipe" href="${page}">Ver receita completa <span>↗</span></a></div></article>`}
 function render(){const list=filtered();grid.innerHTML=list.map(card).join("");document.getElementById("resultCount").textContent=list.length+" "+(list.length===1?"receita":"receitas");document.getElementById("resultsTitle").textContent=savedOnly?"As tuas receitas guardadas":term?"Resultados para “"+term+"”":category==="Todas"?"Receitas em destaque":category;document.getElementById("emptyState").hidden=list.length>0;document.getElementById("savedCount").textContent=saved.length}
 function openRecipe(id){const r=recipes.find(x=>x.id===id);if(!r)return;document.getElementById("dialogContent").innerHTML=`<div class="dialog-body"><div class="dialog-photo"><img src="${r.image}" alt="${r.alt}"></div><p class="eyebrow">O RECEITÃO · ${r.time} MIN</p><h2>${r.name}</h2><p>${r.desc}</p><p><a href="receitas/${recipeSlug(r.name)}.html" style="color:var(--coral);font-size:11px;font-weight:700">Abrir página completa da receita ↗</a></p><p><strong>Porções:</strong> ${r.servings} pessoas &nbsp;·&nbsp; <strong>Preparação:</strong> ${r.prep} min &nbsp;·&nbsp; <strong>Cozedura:</strong> ${r.cook} min</p><h3>Ingredientes</h3><ul>${r.ingredients.map(x=>"<li>"+x+"</li>").join("")}</ul><h3>Preparação</h3><ol>${r.steps.map(x=>"<li>"+x+"</li>").join("")}</ol><p class="photo-credit">Fotografia: <a href="${r.photoUrl}" target="_blank" rel="noopener noreferrer">${r.photoBy} / Unsplash</a>. A fotografia é ilustrativa; a preparação descrita é a receita desta página.</p><button class="dialog-save" id="dialogSave">${saved.includes(r.id)?"♥ Receita guardada":"♡ Guardar receita"}</button></div>`;document.getElementById("dialogSave").onclick=()=>toggleSaved(r.id);dialog.showModal()}
 function toggleSaved(id){saved=saved.includes(id)?saved.filter(x=>x!==id):[...saved,id];try{localStorage.setItem("oreceitao-saved",JSON.stringify(saved));}catch{notify("O navegador não permitiu guardar favoritos nesta sessão.");}render();const b=document.getElementById("dialogSave");if(b)b.textContent=saved.includes(id)?"♥ Receita guardada":"♡ Guardar receita";notify(saved.includes(id)?"Receita guardada.":"Receita removida das guardadas.")}
@@ -20,4 +54,4 @@ grid.addEventListener("click",e=>{const s=e.target.closest("[data-save]"),o=e.ta
 document.getElementById("categoryList").addEventListener("click",e=>{const b=e.target.closest("[data-category]");if(!b)return;savedOnly=false;category=b.dataset.category;document.querySelectorAll(".category-chip").forEach(x=>x.classList.toggle("active",x===b));render()});
 document.getElementById("searchInput").addEventListener("input",e=>{term=e.target.value;savedOnly=false;render()});document.getElementById("searchButton").addEventListener("click",()=>{term=document.getElementById("searchInput").value;savedOnly=false;render();document.getElementById("receitas").scrollIntoView({behavior:"smooth"})});
 document.getElementById("showSaved").addEventListener("click",()=>{savedOnly=true;category="Todas";term="";document.getElementById("searchInput").value="";document.querySelectorAll(".category-chip").forEach(x=>x.classList.toggle("active",x.dataset.category==="Todas"));render();document.getElementById("receitas").scrollIntoView({behavior:"smooth"})});
-document.getElementById("closeDialog").addEventListener("click",()=>dialog.close());dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close()});document.getElementById("year").textContent=new Date().getFullYear();render();
+document.getElementById("closeDialog").addEventListener("click",()=>dialog.close());dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close()});document.getElementById("year").textContent=new Date().getFullYear();render();loadApprovedEditorialRecipes();
