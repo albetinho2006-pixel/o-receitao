@@ -7,7 +7,7 @@ const recipes=[
 {id:6,name:"Panquecas fofas com frutos vermelhos",desc:"Panquecas douradas e macias, perfeitas para um pequeno-almoço especial.",time:20,prep:8,cook:12,servings:3,difficulty:"Fácil",category:["Rápidas","Económicas","Vegetarianas"],image:"https://images.unsplash.com/photo-1598214886806-c87b84b7078b?auto=format&fit=crop&w=1100&q=88",alt:"Pilha de panquecas com morangos e mirtilos",photoBy:"Sam Moghadam Khamseh",photoUrl:"https://unsplash.com/photos/pancakes-with-strawberries-and-blueberries-on-top-yxZSAjyToP4",ingredients:["1 chávena de farinha de trigo (cerca de 125 g)","1 ovo","180 ml de leite","1 colher de sopa de açúcar","1 colher de chá de fermento em pó","1 pitada de sal","1 colher de sopa de óleo ou manteiga derretida","Frutos frescos para servir (opcional)"],steps:["Numa tigela, mistura a farinha, o açúcar, o fermento e o sal.","Noutra tigela, bate o ovo com o leite e o óleo ou manteiga derretida.","Junta os líquidos aos ingredientes secos e mistura apenas até desaparecer a farinha. Pequenos grumos são normais.","Aquece uma frigideira antiaderente em lume médio-baixo e unta muito ligeiramente.","Deita pequenas porções de massa. Vira quando surgirem bolhas à superfície e as bordas começarem a firmar.","Cozinha mais 1 minuto do outro lado. Serve com fruta fresca."]}];
 let category="Todas",term="",saved=[],savedOnly=false;
 async function loadApprovedEditorialRecipes(){
-  const files=["recipes-batch-01.json","recipes-batch-02.json","recipes-batch-03.json","recipes-batch-04.json","recipes-batch-05.json"];
+  const files=["recipes-batch-01.json","recipes-batch-02.json","recipes-batch-03.json","recipes-batch-04.json","recipes-batch-05.json","recipes-batch-06.json"];
   const approved=[];
   for(const file of files){
     try{
